@@ -1,0 +1,8 @@
+Timestamp,Nama Lengkap,Email,Jenis Sekolah,Tipe Sekolah,Bahasa Pengantar,Akreditasi,Kurikulum,Pendidikan Agama,City (Kota),Region (Daerah),Region (Daerah),Region (Daerah),Region (Daerah),Region (Daerah),Transportation,Ekstrakurikuler,Fasilitas,Anggaran SPP,Anggaran Biaya Masuk,"Hasil rekomendasi 3 teratas dari sistem (Tulis persis nama sekolah sesuai yang tampil)
+
+Contoh: SMA Cinta Mulia 123, SMA Harapan 35, SMA Bintang 5","Dari ketiga rekomendasi tersebut, sekolah mana saja yang benar-benar relevan untuk Anda? (Tulis persis nama sekolah sesuai yang tampil)
+
+Contoh: SMA Cinta Mulia 123, SMA Harapan 35"
+6/7/2025 18:20:54,Filbert Aurelian Tjiaranata,filbertaurelian@gmail.com,SMP,Nasional,Bahasa Indonesia,A,Kurikulum 2013,Katolik,Jakarta Utara,,,,Penjaringan,,Antar Jemput Pribadi,Basket,"Lab Komputer, Lapangan",10000000,50000000,"Sekolah Harapan Bangsa 141, SMP Pelita Ilmu 68, SMP Pelita Ilmu 202",SMP Pelita Ilmu 68
+6/8/2025 10:02:56,Frederick Theodore,frederick.theodore@umn.ac.id,SMA,Internasional,Mandarin,A,Cambridge,Budha,Jakarta Selatan,,,,,Jagakarsa,Antar Jemput Pribadi,Robotik,"Lab Komputer, Lapangan",8000000,16000000,"Sekolah Harapan Bangsa 132, SMA Nusantara 218, SMA Nusantara 157",SMA Nusantara 157
+6/8/2025 11:07:41,Nini,ninisusanto88@gmail.com,SMA,Negeri,Bahasa Indonesia,A,Kurikulum Merdeka,Budha,Jakarta Barat,Taman Sari,,,,,Tidak Ada,"KIR, Musik","Lab Komputer, Lapangan, Perpustakaan",800000,5000000,"SMA Nusantara 233, Sekolah Harapan Bangsa 239, SMA Nusantara 179","SMA Nusantara 233, SMA Nusantara 179"
